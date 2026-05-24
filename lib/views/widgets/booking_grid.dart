@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../../models/booking.dart';
+import '../../models/court_reservation_rule.dart';
 import '../../providers/app_scope.dart';
-import '../../providers/booking_provider.dart';
 
-class BookingGrid extends StatelessWidget {
+class BookingGrid extends StatefulWidget {
   const BookingGrid({
     super.key,
     required this.selectedDate,
@@ -15,6 +15,21 @@ class BookingGrid extends StatelessWidget {
   final DateTime selectedDate;
   final void Function(int courtNumber, int startMinutes) onOpenSlot;
   final ValueChanged<Booking> onBookedSlot;
+
+  @override
+  State<BookingGrid> createState() => _BookingGridState();
+}
+
+class _BookingGridState extends State<BookingGrid> {
+  final ScrollController _horizontalController = ScrollController();
+  final ScrollController _verticalController = ScrollController();
+
+  @override
+  void dispose() {
+    _horizontalController.dispose();
+    _verticalController.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -29,7 +44,12 @@ class BookingGrid extends StatelessWidget {
         ((courtColumnWidth + courtColumnGap) * bookings.courts.length);
 
     return Scrollbar(
+      controller: _horizontalController,
+      thumbVisibility: true,
+      trackVisibility: true,
+      interactive: true,
       child: SingleChildScrollView(
+        controller: _horizontalController,
         scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 18),
         child: SizedBox(
@@ -47,41 +67,49 @@ class BookingGrid extends StatelessWidget {
                 ),
               ),
               Expanded(
-                child: SingleChildScrollView(
-                  child: Column(
-                    children: [
-                      for (final slot in bookings.slotStarts)
-                        SizedBox(
-                          height: rowHeight,
-                          child: Row(
-                            children: [
-                              _TimeCell(width: timeColumnWidth, slot: slot),
-                              for (final court in bookings.courts)
-                                Builder(
-                                  builder: (context) {
-                                    final booking = bookings.bookingAt(
-                                      date: selectedDate,
-                                      courtNumber: court.number,
-                                      slotStartMinutes: slot,
-                                    );
-                                    return _BookingCell(
-                                      width: courtColumnWidth,
-                                      booking: booking,
-                                      isStart: booking?.startMinutes == slot,
-                                      onTap: () {
-                                        if (booking == null) {
-                                          onOpenSlot(court.number, slot);
-                                        } else {
-                                          onBookedSlot(booking);
-                                        }
-                                      },
-                                    );
-                                  },
-                                ),
-                            ],
+                child: Scrollbar(
+                  controller: _verticalController,
+                  thumbVisibility: true,
+                  child: SingleChildScrollView(
+                    controller: _verticalController,
+                    child: Column(
+                      children: [
+                        for (final slot in bookings.slotStarts)
+                          SizedBox(
+                            height: rowHeight,
+                            child: Row(
+                              children: [
+                                _TimeCell(width: timeColumnWidth, slot: slot),
+                                for (final court in bookings.courts)
+                                  Builder(
+                                    builder: (context) {
+                                      final booking = bookings.bookingAt(
+                                        date: widget.selectedDate,
+                                        courtNumber: court.number,
+                                        slotStartMinutes: slot,
+                                      );
+                                      return _BookingCell(
+                                        width: courtColumnWidth,
+                                        booking: booking,
+                                        isStart: booking?.startMinutes == slot,
+                                        onTap: () {
+                                          if (booking == null) {
+                                            widget.onOpenSlot(
+                                              court.number,
+                                              slot,
+                                            );
+                                          } else {
+                                            widget.onBookedSlot(booking);
+                                          }
+                                        },
+                                      );
+                                    },
+                                  ),
+                              ],
+                            ),
                           ),
-                        ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
               ),
@@ -112,9 +140,9 @@ class _HeaderCell extends StatelessWidget {
       child: Text(
         label,
         style: Theme.of(context).textTheme.titleSmall?.copyWith(
-              color: Theme.of(context).colorScheme.onPrimary,
-              fontWeight: FontWeight.w700,
-            ),
+          color: Theme.of(context).colorScheme.onPrimary,
+          fontWeight: FontWeight.w700,
+        ),
       ),
     );
   }
@@ -199,12 +227,12 @@ class _BookingCell extends StatelessWidget {
                   ),
                 )
               : isStart
-                  ? _BookedLabel(booking: item, color: foreground)
-                  : Icon(
-                      Icons.more_horiz,
-                      color: foreground.withValues(alpha: 0.75),
-                      size: 18,
-                    ),
+              ? _BookedLabel(booking: item, color: foreground)
+              : Icon(
+                  Icons.more_horiz,
+                  color: foreground.withValues(alpha: 0.75),
+                  size: 18,
+                ),
         ),
       ),
     );
@@ -223,10 +251,15 @@ class _BookedLabel extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final title = _purpose(booking.purpose);
+    final title =
+        booking.purpose == BookingPurpose.play && booking.playType != null
+        ? _playType(booking.playType!)
+        : _purpose(booking.purpose);
     final detail = booking.members.isEmpty
         ? '${booking.durationMinutes} min'
-        : booking.members.map((member) => member.name.split(' ').first).join(', ');
+        : booking.members
+              .map((member) => member.name.split(' ').first)
+              .join(', ');
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -245,9 +278,9 @@ class _BookedLabel extends StatelessWidget {
                 title,
                 overflow: TextOverflow.ellipsis,
                 style: Theme.of(context).textTheme.labelMedium?.copyWith(
-                      color: color,
-                      fontWeight: FontWeight.w700,
-                    ),
+                  color: color,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
             ),
           ],
@@ -261,6 +294,14 @@ class _BookedLabel extends StatelessWidget {
       ],
     );
   }
+}
+
+String _playType(CourtPlayType playType) {
+  return switch (playType) {
+    CourtPlayType.singles => 'Singles',
+    CourtPlayType.doubles => 'Doubles',
+    CourtPlayType.ballMachine => 'Ball Machine',
+  };
 }
 
 String _purpose(BookingPurpose purpose) {

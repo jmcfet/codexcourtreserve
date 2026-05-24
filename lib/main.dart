@@ -14,7 +14,7 @@ void main() {
       memberProvider: MemberProvider.remoteWithMockFallback(
         databaseProvider: LandingTennisMemberDatabaseProvider(),
       ),
-      bookingProvider: BookingProvider.seeded(),
+      bookingProvider: BookingProvider.localFile(),
       child: const MyCourtApp(),
     ),
   );

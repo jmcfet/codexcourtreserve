@@ -22,7 +22,8 @@ class Member {
     ]);
 
     final email = _readString(json, const ['email', 'emailAddress']);
-    final id = _readString(json, const ['id', 'userId', 'accountId']) ??
+    final id =
+        _readString(json, const ['id', 'userId', 'accountId']) ??
         email ??
         name ??
         combinedName;
@@ -31,7 +32,8 @@ class Member {
       id: id,
       name: name ?? combinedName,
       email: email ?? '',
-      phoneNumber: _readString(json, const [
+      phoneNumber:
+          _readString(json, const [
             'phoneNumber',
             'phonenumber',
             'phone',
@@ -46,6 +48,23 @@ class Member {
   final String name;
   final String email;
   final String phoneNumber;
+
+  bool get isGuest {
+    const guestNames = {'guest1', 'guest2', 'guest3'};
+    final emailHandle = email.split('@').first;
+    return guestNames.contains(id.trim().toLowerCase()) ||
+        guestNames.contains(name.trim().toLowerCase()) ||
+        guestNames.contains(emailHandle.trim().toLowerCase());
+  }
+
+  Map<String, dynamic> toJson() {
+    return <String, dynamic>{
+      'id': id,
+      'name': name,
+      'email': email,
+      'phoneNumber': phoneNumber,
+    };
+  }
 
   static String? _readString(Map<String, dynamic> json, List<String> keys) {
     for (final key in keys) {

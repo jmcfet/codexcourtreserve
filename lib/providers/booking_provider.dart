@@ -3,15 +3,36 @@ import 'package:flutter/foundation.dart';
 import '../models/app_user.dart';
 import '../models/booking.dart';
 import '../models/court.dart';
+import '../models/court_reservation_rule.dart';
 import '../models/member.dart';
 import '../models/recurrence_rule.dart';
+import 'booking_storage_provider.dart';
 
 class BookingProvider extends ChangeNotifier {
-  BookingProvider({List<Booking>? bookings})
-      : _bookings = bookings ?? <Booking>[];
+  BookingProvider({
+    List<Booking>? bookings,
+    BookingStorageProvider? storageProvider,
+  }) : _bookings = bookings ?? <Booking>[],
+       _storageProvider = storageProvider {
+    if (_storageProvider != null) {
+      Future<void>.microtask(loadBookings);
+    }
+  }
 
   factory BookingProvider.seeded() {
     return BookingProvider();
+  }
+
+  factory BookingProvider.localFile({String? filePath}) {
+    return BookingProvider(
+      storageProvider: LocalFileBookingStorageProvider(filePath: filePath),
+    );
+  }
+
+  factory BookingProvider.database({
+    required BookingStorageProvider storageProvider,
+  }) {
+    return BookingProvider(storageProvider: storageProvider);
   }
 
   static const int firstSlotMinutes = 7 * 60;
@@ -25,14 +46,45 @@ class BookingProvider extends ChangeNotifier {
     Court(number: 4, name: 'Court 4'),
     Court(number: 5, name: 'Court 5'),
     Court(number: 6, name: 'Court 6'),
+    Court(number: 7, name: 'Court 7'),
+    Court(number: 8, name: 'Court 8'),
   ];
 
   final List<Booking> _bookings;
+  final BookingStorageProvider? _storageProvider;
+  bool _isLoading = false;
+  String? _storageError;
+
+  bool get isLoading => _isLoading;
+  String? get storageError => _storageError;
 
   List<int> get slotStarts => List<int>.generate(
-        ((lastSlotStartMinutes - firstSlotMinutes) ~/ slotMinutes) + 1,
-        (index) => firstSlotMinutes + (index * slotMinutes),
-      );
+    ((lastSlotStartMinutes - firstSlotMinutes) ~/ slotMinutes) + 1,
+    (index) => firstSlotMinutes + (index * slotMinutes),
+  );
+
+  Future<void> loadBookings() async {
+    final storageProvider = _storageProvider;
+    if (storageProvider == null || _isLoading) {
+      return;
+    }
+
+    _isLoading = true;
+    _storageError = null;
+    notifyListeners();
+
+    try {
+      final loadedBookings = await storageProvider.loadBookings();
+      _bookings
+        ..clear()
+        ..addAll(loadedBookings);
+    } catch (error) {
+      _storageError = error.toString();
+    } finally {
+      _isLoading = false;
+      notifyListeners();
+    }
+  }
 
   List<Booking> bookingsForDate(DateTime date) {
     return _bookings
@@ -80,6 +132,7 @@ class BookingProvider extends ChangeNotifier {
     required int startMinutes,
     required int durationMinutes,
     required List<Member> members,
+    required CourtPlayType playType,
     required AppUser createdBy,
   }) {
     if (!canBook(
@@ -100,11 +153,15 @@ class BookingProvider extends ChangeNotifier {
         durationMinutes: durationMinutes,
         owner: BookingOwner.member,
         purpose: BookingPurpose.play,
-        members: members.take(4).toList(growable: false),
+        members: members
+            .take(playType == CourtPlayType.singles ? 2 : 4)
+            .toList(growable: false),
+        playType: playType,
         createdBy: createdBy,
       ),
     );
     notifyListeners();
+    _saveBookings();
     return true;
   }
 
@@ -118,9 +175,11 @@ class BookingProvider extends ChangeNotifier {
   }) {
     final recurrenceId = _newId('repeat');
     var added = 0;
-    for (var day = _dateOnly(rule.startDate);
-        !day.isAfter(rule.endDate);
-        day = day.add(const Duration(days: 1))) {
+    for (
+      var day = _dateOnly(rule.startDate);
+      !day.isAfter(rule.endDate);
+      day = day.add(const Duration(days: 1))
+    ) {
       if (!rule.appliesTo(day)) {
         continue;
       }
@@ -151,12 +210,13 @@ class BookingProvider extends ChangeNotifier {
 
     if (added > 0) {
       notifyListeners();
+      _saveBookings();
     }
     return added;
   }
 
   bool cancelBooking(Booking booking, AppUser user) {
-    if (booking.isAdminOwned && !user.isAdmin) {
+    if (!booking.canBeManagedBy(user)) {
       return false;
     }
     final bookingIndex = _bookings.indexWhere((item) => item.id == booking.id);
@@ -166,8 +226,24 @@ class BookingProvider extends ChangeNotifier {
     }
     if (removed) {
       notifyListeners();
+      _saveBookings();
     }
     return removed;
+  }
+
+  Future<void> _saveBookings() async {
+    final storageProvider = _storageProvider;
+    if (storageProvider == null) {
+      return;
+    }
+
+    try {
+      await storageProvider.saveBookings(List<Booking>.unmodifiable(_bookings));
+      _storageError = null;
+    } catch (error) {
+      _storageError = error.toString();
+      notifyListeners();
+    }
   }
 
   String _newId(String prefix) =>

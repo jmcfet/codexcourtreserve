@@ -10,6 +10,19 @@ class AppUser {
     this.tokenExpiresAt,
   });
 
+  factory AppUser.fromJson(Map<String, dynamic> json) {
+    return AppUser(
+      name: json['name']?.toString() ?? '',
+      email: json['email']?.toString() ?? '',
+      role: _roleFromName(json['role']?.toString() ?? AppRole.user.name),
+      accessToken: json['accessToken']?.toString(),
+      tokenType: json['tokenType']?.toString(),
+      tokenExpiresAt: json['tokenExpiresAt'] == null
+          ? null
+          : DateTime.parse(json['tokenExpiresAt'].toString()),
+    );
+  }
+
   final String name;
   final String email;
   final AppRole role;
@@ -35,6 +48,24 @@ class AppUser {
       accessToken: accessToken ?? this.accessToken,
       tokenType: tokenType ?? this.tokenType,
       tokenExpiresAt: tokenExpiresAt ?? this.tokenExpiresAt,
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return <String, dynamic>{
+      'name': name,
+      'email': email,
+      'role': role.name,
+      'accessToken': accessToken,
+      'tokenType': tokenType,
+      'tokenExpiresAt': tokenExpiresAt?.toIso8601String(),
+    };
+  }
+
+  static AppRole _roleFromName(String name) {
+    return AppRole.values.firstWhere(
+      (role) => role.name == name,
+      orElse: () => AppRole.user,
     );
   }
 }

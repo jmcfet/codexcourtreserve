@@ -1,0 +1,4174 @@
+[
+  {
+    "id": "admin-1778699815465856-0",
+    "date": "2026-05-13T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-1",
+    "date": "2026-05-13T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-2",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-3",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-4",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-5",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-6",
+    "date": "2026-05-18T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-7",
+    "date": "2026-05-18T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-8",
+    "date": "2026-05-19T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-9",
+    "date": "2026-05-19T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-10",
+    "date": "2026-05-20T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-11",
+    "date": "2026-05-20T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-12",
+    "date": "2026-05-21T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-13",
+    "date": "2026-05-21T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815465856-14",
+    "date": "2026-05-22T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-15",
+    "date": "2026-05-22T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-16",
+    "date": "2026-05-25T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-17",
+    "date": "2026-05-25T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-18",
+    "date": "2026-05-26T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-19",
+    "date": "2026-05-26T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-20",
+    "date": "2026-05-27T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-21",
+    "date": "2026-05-27T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-22",
+    "date": "2026-05-28T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-23",
+    "date": "2026-05-28T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-24",
+    "date": "2026-05-29T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-25",
+    "date": "2026-05-29T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-26",
+    "date": "2026-06-01T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-27",
+    "date": "2026-06-01T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-28",
+    "date": "2026-06-02T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-29",
+    "date": "2026-06-02T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-30",
+    "date": "2026-06-03T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-31",
+    "date": "2026-06-03T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-32",
+    "date": "2026-06-04T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-33",
+    "date": "2026-06-04T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-34",
+    "date": "2026-06-05T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-35",
+    "date": "2026-06-05T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-36",
+    "date": "2026-06-08T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-37",
+    "date": "2026-06-08T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-38",
+    "date": "2026-06-09T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-39",
+    "date": "2026-06-09T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-40",
+    "date": "2026-06-10T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-41",
+    "date": "2026-06-10T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-42",
+    "date": "2026-06-11T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-43",
+    "date": "2026-06-11T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-44",
+    "date": "2026-06-12T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699815466855-45",
+    "date": "2026-06-12T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699815464836-0"
+  },
+  {
+    "id": "admin-1778699858476350-46",
+    "date": "2026-05-13T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-47",
+    "date": "2026-05-13T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-48",
+    "date": "2026-05-13T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-49",
+    "date": "2026-05-13T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-50",
+    "date": "2026-05-13T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-51",
+    "date": "2026-05-13T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-52",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-53",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-54",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-55",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-56",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-57",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-58",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-59",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-60",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-61",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-62",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-63",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-64",
+    "date": "2026-05-18T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-65",
+    "date": "2026-05-18T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-66",
+    "date": "2026-05-18T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-67",
+    "date": "2026-05-18T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-68",
+    "date": "2026-05-18T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-69",
+    "date": "2026-05-18T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-70",
+    "date": "2026-05-19T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-71",
+    "date": "2026-05-19T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-72",
+    "date": "2026-05-19T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-73",
+    "date": "2026-05-19T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-74",
+    "date": "2026-05-19T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-75",
+    "date": "2026-05-19T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-76",
+    "date": "2026-05-20T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-77",
+    "date": "2026-05-20T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-78",
+    "date": "2026-05-20T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-79",
+    "date": "2026-05-20T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-80",
+    "date": "2026-05-20T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-81",
+    "date": "2026-05-20T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-82",
+    "date": "2026-05-21T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-83",
+    "date": "2026-05-21T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-84",
+    "date": "2026-05-21T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-85",
+    "date": "2026-05-21T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-86",
+    "date": "2026-05-21T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-87",
+    "date": "2026-05-21T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-88",
+    "date": "2026-05-22T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-89",
+    "date": "2026-05-22T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-90",
+    "date": "2026-05-22T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-91",
+    "date": "2026-05-22T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-92",
+    "date": "2026-05-22T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-93",
+    "date": "2026-05-22T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-94",
+    "date": "2026-05-25T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-95",
+    "date": "2026-05-25T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-96",
+    "date": "2026-05-25T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-97",
+    "date": "2026-05-25T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-98",
+    "date": "2026-05-25T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-99",
+    "date": "2026-05-25T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-100",
+    "date": "2026-05-26T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-101",
+    "date": "2026-05-26T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-102",
+    "date": "2026-05-26T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-103",
+    "date": "2026-05-26T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-104",
+    "date": "2026-05-26T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-105",
+    "date": "2026-05-26T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-106",
+    "date": "2026-05-27T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-107",
+    "date": "2026-05-27T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-108",
+    "date": "2026-05-27T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-109",
+    "date": "2026-05-27T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-110",
+    "date": "2026-05-27T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-111",
+    "date": "2026-05-27T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-112",
+    "date": "2026-05-28T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-113",
+    "date": "2026-05-28T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-114",
+    "date": "2026-05-28T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-115",
+    "date": "2026-05-28T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-116",
+    "date": "2026-05-28T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-117",
+    "date": "2026-05-28T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-118",
+    "date": "2026-05-29T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-119",
+    "date": "2026-05-29T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-120",
+    "date": "2026-05-29T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-121",
+    "date": "2026-05-29T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-122",
+    "date": "2026-05-29T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858476350-123",
+    "date": "2026-05-29T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-124",
+    "date": "2026-06-01T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-125",
+    "date": "2026-06-01T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-126",
+    "date": "2026-06-01T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-127",
+    "date": "2026-06-01T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-128",
+    "date": "2026-06-01T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-129",
+    "date": "2026-06-01T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-130",
+    "date": "2026-06-02T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-131",
+    "date": "2026-06-02T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-132",
+    "date": "2026-06-02T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-133",
+    "date": "2026-06-02T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-134",
+    "date": "2026-06-02T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-135",
+    "date": "2026-06-02T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-136",
+    "date": "2026-06-03T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-137",
+    "date": "2026-06-03T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-138",
+    "date": "2026-06-03T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-139",
+    "date": "2026-06-03T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-140",
+    "date": "2026-06-03T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-141",
+    "date": "2026-06-03T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-142",
+    "date": "2026-06-04T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-143",
+    "date": "2026-06-04T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-144",
+    "date": "2026-06-04T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-145",
+    "date": "2026-06-04T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-146",
+    "date": "2026-06-04T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-147",
+    "date": "2026-06-04T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-148",
+    "date": "2026-06-05T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-149",
+    "date": "2026-06-05T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-150",
+    "date": "2026-06-05T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-151",
+    "date": "2026-06-05T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-152",
+    "date": "2026-06-05T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-153",
+    "date": "2026-06-05T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-154",
+    "date": "2026-06-08T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-155",
+    "date": "2026-06-08T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-156",
+    "date": "2026-06-08T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-157",
+    "date": "2026-06-08T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-158",
+    "date": "2026-06-08T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-159",
+    "date": "2026-06-08T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-160",
+    "date": "2026-06-09T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-161",
+    "date": "2026-06-09T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-162",
+    "date": "2026-06-09T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-163",
+    "date": "2026-06-09T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-164",
+    "date": "2026-06-09T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-165",
+    "date": "2026-06-09T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-166",
+    "date": "2026-06-10T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-167",
+    "date": "2026-06-10T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-168",
+    "date": "2026-06-10T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-169",
+    "date": "2026-06-10T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-170",
+    "date": "2026-06-10T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-171",
+    "date": "2026-06-10T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-172",
+    "date": "2026-06-11T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-173",
+    "date": "2026-06-11T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-174",
+    "date": "2026-06-11T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-175",
+    "date": "2026-06-11T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-176",
+    "date": "2026-06-11T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-177",
+    "date": "2026-06-11T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-178",
+    "date": "2026-06-12T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-179",
+    "date": "2026-06-12T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-180",
+    "date": "2026-06-12T00:00:00.000",
+    "courtNumber": 5,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-181",
+    "date": "2026-06-12T00:00:00.000",
+    "courtNumber": 6,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-182",
+    "date": "2026-06-12T00:00:00.000",
+    "courtNumber": 7,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "admin-1778699858477349-183",
+    "date": "2026-06-12T00:00:00.000",
+    "courtNumber": 8,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "admin",
+    "purpose": "lottery",
+    "createdBy": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "admin",
+      "accessToken": null,
+      "tokenType": null,
+      "tokenExpiresAt": null
+    },
+    "members": [],
+    "playType": null,
+    "recurrenceId": "repeat-1778699858475350-46"
+  },
+  {
+    "id": "play-1778700073480990-184",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 480,
+    "durationMinutes": 90,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "hQhPpOd5Sp8piWwETlZ1xH53H6WiJGMMJoHVWjha6jUzMOKBsqUT6Fp0e8JsZKlHffsxktWsYjPVd8ueZuZrgKg9EYwNKuk3Jo0RWr9I-_NyHjulyi1T5IgbbIawQtm7gxwe4AMhrhULWybXKEmOXpRjpofY1cdVXbfCpYI127-zZu7Qh-NVFr2vho4PCS2R3k3dayqWxRwe72-6EMzLhq4R8J4wTLnI0xUi3e2jY3hlGdvXVQFvilCq_IZbr0T0xLRXtCdwpqHZ_5tqnj0ppq4XDMukt9jajbIQ7xyE2ckS5Mfzb3SIaB1nKXLU4s1p1Ka4P1p34ZPEwR8OX2pa_wMnHV1yuCQHIaQOZ1qCAdVxtxmz9aZbx9aBHXi-tlevY2BHV45-8b8TpUPxU86H7hda69tdbJEip4gwUOE9gQ1CLBWYxw6efXubZNGKArcivrhF2QuVNAHJeZADsJ5Mp1izg_ny15-UvKsy7WSdFOc",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-27T15:19:40.702156"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "marier@boreal.org",
+        "name": "Marie Reed",
+        "email": "marier@boreal.org",
+        "phoneNumber": ""
+      },
+      {
+        "id": "mark@jendell.com",
+        "name": "mark cantor",
+        "email": "mark@jendell.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "micheleengdahl@comcast.net",
+        "name": "Michele Engdahl",
+        "email": "micheleengdahl@comcast.net",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "doubles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778714416032297-185",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 480,
+    "durationMinutes": 90,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "SZvbIrCVf66ZI7KIH0qzuFDud_5pblRcLY8VuW23TC9cOzPcwZVRf72e5WG0RilFO47_IftudxlgWLVIzq46zJZ7KA1_Efce-KWJJyvmB3tNQ3uoNLpf9wi8j8QwjO8kfk5bkrjG6qUyS8N9XmXy1aP-K5iSmn_t1nVk4-c-93u05Os7VOOK3_sbPC_333DALL4D-ZYgPbrV7RD7zkjnNzu8j9PC-bpBNqrQGC9JDcjrIwhS4eZuHc6lFnGpR0uWuS5P5bLJD85NKVuSXNQnFmt9kFu214tOMqVcK3dTGWpaMRwU0uFLW4w37nt0qG7EKDQXwl0VQH80xlR883rlMvMAQZHPPe90dnJCJemfpVonZQ4mTpzzdCe1EMygT3RnkUgNqb9Egg4j4gfVCKcrCMF16sxSyg3KWem26VYNqZrrNE4i0VYQvDdz7KAt7lWKbHR5-4d8Dfv9Go51-ISET6nCx1GO4KdWxT8sipQyW0U",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-27T19:17:55.299230"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest1@abc.com",
+        "name": "guest1",
+        "email": "guest1@abc.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest2@abc.com",
+        "name": "guest2",
+        "email": "guest2@abc.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest3@abc.com",
+        "name": "guest3",
+        "email": "guest3@abc.com",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "doubles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778782867063676-186",
+    "date": "2026-05-16T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 570,
+    "durationMinutes": 90,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "wsrjgRK9Cg0DRX7Q0zIKp_B3sWE5lz3neLzWpBaJqXxTWF3QWXPL6GLbAZShICxIYYu3XXSkwzmsOD0QvM7YEv4ZmxQ7DgKao74NLoWPhYyV1Bz3pN5-xw-lmLlwrxHz6vwTUinHsOOZcQUXuIjMhPjepNZW1f3jBjUn1Ff2_xe7Af0kFOkToToHQyqlwqNciM9RXQvNw0D8qfv7NY4ZOgtyHGnXVkRNvu-US4-0IA5ZKQhMGLa7sAdfqm7rGPngNUuTMt8KKzem4NBtkniO3mnoeYkjwruBMybmrYYnk5WIuB8rU71lpI2NPgH8sSjGj4nxt7v4M1fus827wgbPwlYOxQqB3ab15t_4MwVsOsSSgzURUvxnoR3-_zF2UJI_l2eaC9gkhqbV3G5Z8lN5W6dNNUrVe-a4tqC_GXGjypnCZxdo_NN0pMpaK1h0ncGoNPDltv_2EWvRHTaCymZxJy6ARVGMiIPs99qjlQTypq0",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T14:18:29.399684"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "marier@boreal.org",
+        "name": "Marie Reed",
+        "email": "marier@boreal.org",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest1@abc.com",
+        "name": "guest1",
+        "email": "guest1@abc.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest2@abc.com",
+        "name": "guest2",
+        "email": "guest2@abc.com",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "doubles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778782950588152-187",
+    "date": "2026-05-16T00:00:00.000",
+    "courtNumber": 2,
+    "startMinutes": 570,
+    "durationMinutes": 60,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "wsrjgRK9Cg0DRX7Q0zIKp_B3sWE5lz3neLzWpBaJqXxTWF3QWXPL6GLbAZShICxIYYu3XXSkwzmsOD0QvM7YEv4ZmxQ7DgKao74NLoWPhYyV1Bz3pN5-xw-lmLlwrxHz6vwTUinHsOOZcQUXuIjMhPjepNZW1f3jBjUn1Ff2_xe7Af0kFOkToToHQyqlwqNciM9RXQvNw0D8qfv7NY4ZOgtyHGnXVkRNvu-US4-0IA5ZKQhMGLa7sAdfqm7rGPngNUuTMt8KKzem4NBtkniO3mnoeYkjwruBMybmrYYnk5WIuB8rU71lpI2NPgH8sSjGj4nxt7v4M1fus827wgbPwlYOxQqB3ab15t_4MwVsOsSSgzURUvxnoR3-_zF2UJI_l2eaC9gkhqbV3G5Z8lN5W6dNNUrVe-a4tqC_GXGjypnCZxdo_NN0pMpaK1h0ncGoNPDltv_2EWvRHTaCymZxJy6ARVGMiIPs99qjlQTypq0",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T14:18:29.399684"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "amygrossmanpr@gmail.com",
+        "name": "Amy Grossman",
+        "email": "amygrossmanpr@gmail.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest2@abc.com",
+        "name": "guest2",
+        "email": "guest2@abc.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest3@abc.com",
+        "name": "guest3",
+        "email": "guest3@abc.com",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "doubles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778783352240019-188",
+    "date": "2026-05-16T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 570,
+    "durationMinutes": 60,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "wsrjgRK9Cg0DRX7Q0zIKp_B3sWE5lz3neLzWpBaJqXxTWF3QWXPL6GLbAZShICxIYYu3XXSkwzmsOD0QvM7YEv4ZmxQ7DgKao74NLoWPhYyV1Bz3pN5-xw-lmLlwrxHz6vwTUinHsOOZcQUXuIjMhPjepNZW1f3jBjUn1Ff2_xe7Af0kFOkToToHQyqlwqNciM9RXQvNw0D8qfv7NY4ZOgtyHGnXVkRNvu-US4-0IA5ZKQhMGLa7sAdfqm7rGPngNUuTMt8KKzem4NBtkniO3mnoeYkjwruBMybmrYYnk5WIuB8rU71lpI2NPgH8sSjGj4nxt7v4M1fus827wgbPwlYOxQqB3ab15t_4MwVsOsSSgzURUvxnoR3-_zF2UJI_l2eaC9gkhqbV3G5Z8lN5W6dNNUrVe-a4tqC_GXGjypnCZxdo_NN0pMpaK1h0ncGoNPDltv_2EWvRHTaCymZxJy6ARVGMiIPs99qjlQTypq0",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T14:18:29.399684"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "amygrossmanpr@gmail.com",
+        "name": "Amy Grossman",
+        "email": "amygrossmanpr@gmail.com",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "singles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778788586474875-189",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 960,
+    "durationMinutes": 60,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "_3drINMjjTKEUvbl1KCo0KpwMt923FlIpmxc3uk4LlL_b0axhIx30WZFkHIze5nGKySAPCv_3LUXXRatpwMVJ_FDneYFdeWNEYEJIGtrFh18xeTMzliVPSd51Y7VyH_HsDVoPN1j2olEJFQR3DLcGSaTOEXa51VnqUXB0LJQnmJay-QJ5xcC6tGmIHFbwdk8-XaEya4kA2titz4-SmEG2BywCiNlD5ZWHQjN7X4mfaAjhoIzJf1BoSBW5_euEtY3RnQv0Zb-3Ebprf_AgYu_59cflBrBOlAjGPEtLxnR3x_fQSH7ekA12tIqn7ow5rQ459U3-JBUNWn9L25heRglIpw_iPJ6EPjdb5hHhMhnHos6yfsJRsf5RhFzbtJyt5XWqt8a-skiMUnmerUGyZXibfu0l7-tdK_HE4G2FEME3cTa-wn6O8ozlhKZB4z-SehWpqSs8t2EnvPyhRDBzmRQOnXkiNy3KfWvEd0TX9twIu8",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T15:56:09.048108"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "marier@boreal.org",
+        "name": "Marie Reed",
+        "email": "marier@boreal.org",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "singles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778789478380886-190",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 1020,
+    "durationMinutes": 60,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "PAxkw08QSXi_8AONqD4KzPuvYvcx4XsndcTe-MuN4FdTizlNm3ezJu3EVd8KnJJCCYaOr9_9tuF3PfJif-7z8IX4wQrsvWCQoRi3oTLPCHfGGyKv1lgPkmrLvClTGeUNKcDl-G3PK8O1YLTvPE1MtW1v5_4ANwex1-rZr3D4BejuKtrXOpvkGp9lx3TImhL0KiH-40bAQCBVAz8hGH0zdVg5bOS1kLQLHt2YMkjeQ96KmKxzF9kuDlTVYygrDezUaBHrrNZf3OMkXKtwXwXkN_6dTIoALpchu5EBy2f4HE6JharuA9b-1Ioh-HrVZ3jSKPwlcZ4rHYxHDc_CLJiTt95fNLwtgHo0hQd1nR2wf5muQ-v6zM0F7WYo18UXBmxJeDdX4ooP0PcveeuOOT1FoIWW-Hfj_lUesUb3Alpn2C7d2nuAvwX7LdAL3844Xb9EApk5CPRapcUY_fohS158PVbojE2Qu0uTmkZxP4rrSM4",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T15:59:59.832973"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "amygrossmanpr@gmail.com",
+        "name": "Amy Grossman",
+        "email": "amygrossmanpr@gmail.com",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "singles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778789576000412-191",
+    "date": "2026-05-16T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 750,
+    "durationMinutes": 60,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "PAxkw08QSXi_8AONqD4KzPuvYvcx4XsndcTe-MuN4FdTizlNm3ezJu3EVd8KnJJCCYaOr9_9tuF3PfJif-7z8IX4wQrsvWCQoRi3oTLPCHfGGyKv1lgPkmrLvClTGeUNKcDl-G3PK8O1YLTvPE1MtW1v5_4ANwex1-rZr3D4BejuKtrXOpvkGp9lx3TImhL0KiH-40bAQCBVAz8hGH0zdVg5bOS1kLQLHt2YMkjeQ96KmKxzF9kuDlTVYygrDezUaBHrrNZf3OMkXKtwXwXkN_6dTIoALpchu5EBy2f4HE6JharuA9b-1Ioh-HrVZ3jSKPwlcZ4rHYxHDc_CLJiTt95fNLwtgHo0hQd1nR2wf5muQ-v6zM0F7WYo18UXBmxJeDdX4ooP0PcveeuOOT1FoIWW-Hfj_lUesUb3Alpn2C7d2nuAvwX7LdAL3844Xb9EApk5CPRapcUY_fohS158PVbojE2Qu0uTmkZxP4rrSM4",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T15:59:59.832973"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest1@abc.com",
+        "name": "guest1",
+        "email": "guest1@abc.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest3@abc.com",
+        "name": "guest3",
+        "email": "guest3@abc.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "guest2@abc.com",
+        "name": "guest2",
+        "email": "guest2@abc.com",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "doubles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778794998444328-192",
+    "date": "2026-05-14T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 1080,
+    "durationMinutes": 60,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "PAxkw08QSXi_8AONqD4KzPuvYvcx4XsndcTe-MuN4FdTizlNm3ezJu3EVd8KnJJCCYaOr9_9tuF3PfJif-7z8IX4wQrsvWCQoRi3oTLPCHfGGyKv1lgPkmrLvClTGeUNKcDl-G3PK8O1YLTvPE1MtW1v5_4ANwex1-rZr3D4BejuKtrXOpvkGp9lx3TImhL0KiH-40bAQCBVAz8hGH0zdVg5bOS1kLQLHt2YMkjeQ96KmKxzF9kuDlTVYygrDezUaBHrrNZf3OMkXKtwXwXkN_6dTIoALpchu5EBy2f4HE6JharuA9b-1Ioh-HrVZ3jSKPwlcZ4rHYxHDc_CLJiTt95fNLwtgHo0hQd1nR2wf5muQ-v6zM0F7WYo18UXBmxJeDdX4ooP0PcveeuOOT1FoIWW-Hfj_lUesUb3Alpn2C7d2nuAvwX7LdAL3844Xb9EApk5CPRapcUY_fohS158PVbojE2Qu0uTmkZxP4rrSM4",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T15:59:59.832973"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "marier@boreal.org",
+        "name": "Marie Reed",
+        "email": "marier@boreal.org",
+        "phoneNumber": ""
+      },
+      {
+        "id": "mark@jendell.com",
+        "name": "mark cantor",
+        "email": "mark@jendell.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "curlytennislady@aol.com",
+        "name": "bonnie warren",
+        "email": "curlytennislady@aol.com",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "doubles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778795040815726-193",
+    "date": "2026-05-16T00:00:00.000",
+    "courtNumber": 3,
+    "startMinutes": 900,
+    "durationMinutes": 60,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "PAxkw08QSXi_8AONqD4KzPuvYvcx4XsndcTe-MuN4FdTizlNm3ezJu3EVd8KnJJCCYaOr9_9tuF3PfJif-7z8IX4wQrsvWCQoRi3oTLPCHfGGyKv1lgPkmrLvClTGeUNKcDl-G3PK8O1YLTvPE1MtW1v5_4ANwex1-rZr3D4BejuKtrXOpvkGp9lx3TImhL0KiH-40bAQCBVAz8hGH0zdVg5bOS1kLQLHt2YMkjeQ96KmKxzF9kuDlTVYygrDezUaBHrrNZf3OMkXKtwXwXkN_6dTIoALpchu5EBy2f4HE6JharuA9b-1Ioh-HrVZ3jSKPwlcZ4rHYxHDc_CLJiTt95fNLwtgHo0hQd1nR2wf5muQ-v6zM0F7WYo18UXBmxJeDdX4ooP0PcveeuOOT1FoIWW-Hfj_lUesUb3Alpn2C7d2nuAvwX7LdAL3844Xb9EApk5CPRapcUY_fohS158PVbojE2Qu0uTmkZxP4rrSM4",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T15:59:59.832973"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "marier@boreal.org",
+        "name": "Marie Reed",
+        "email": "marier@boreal.org",
+        "phoneNumber": ""
+      },
+      {
+        "id": "mark@jendell.com",
+        "name": "mark cantor",
+        "email": "mark@jendell.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "micheleengdahl@comcast.net",
+        "name": "Michele Engdahl",
+        "email": "micheleengdahl@comcast.net",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "doubles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778795067916446-194",
+    "date": "2026-05-16T00:00:00.000",
+    "courtNumber": 4,
+    "startMinutes": 900,
+    "durationMinutes": 60,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "PAxkw08QSXi_8AONqD4KzPuvYvcx4XsndcTe-MuN4FdTizlNm3ezJu3EVd8KnJJCCYaOr9_9tuF3PfJif-7z8IX4wQrsvWCQoRi3oTLPCHfGGyKv1lgPkmrLvClTGeUNKcDl-G3PK8O1YLTvPE1MtW1v5_4ANwex1-rZr3D4BejuKtrXOpvkGp9lx3TImhL0KiH-40bAQCBVAz8hGH0zdVg5bOS1kLQLHt2YMkjeQ96KmKxzF9kuDlTVYygrDezUaBHrrNZf3OMkXKtwXwXkN_6dTIoALpchu5EBy2f4HE6JharuA9b-1Ioh-HrVZ3jSKPwlcZ4rHYxHDc_CLJiTt95fNLwtgHo0hQd1nR2wf5muQ-v6zM0F7WYo18UXBmxJeDdX4ooP0PcveeuOOT1FoIWW-Hfj_lUesUb3Alpn2C7d2nuAvwX7LdAL3844Xb9EApk5CPRapcUY_fohS158PVbojE2Qu0uTmkZxP4rrSM4",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T15:59:59.832973"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "marier@boreal.org",
+        "name": "Marie Reed",
+        "email": "marier@boreal.org",
+        "phoneNumber": ""
+      },
+      {
+        "id": "sshroder@verizon.net",
+        "name": "Susan Shroder",
+        "email": "sshroder@verizon.net",
+        "phoneNumber": ""
+      },
+      {
+        "id": "curlytennislady@aol.com",
+        "name": "bonnie warren",
+        "email": "curlytennislady@aol.com",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "doubles",
+    "recurrenceId": null
+  },
+  {
+    "id": "play-1778867781787922-195",
+    "date": "2026-05-15T00:00:00.000",
+    "courtNumber": 1,
+    "startMinutes": 960,
+    "durationMinutes": 90,
+    "owner": "member",
+    "purpose": "play",
+    "createdBy": {
+      "name": "jmcfet",
+      "email": "jmcfet@example.com",
+      "role": "user",
+      "accessToken": "PAxkw08QSXi_8AONqD4KzPuvYvcx4XsndcTe-MuN4FdTizlNm3ezJu3EVd8KnJJCCYaOr9_9tuF3PfJif-7z8IX4wQrsvWCQoRi3oTLPCHfGGyKv1lgPkmrLvClTGeUNKcDl-G3PK8O1YLTvPE1MtW1v5_4ANwex1-rZr3D4BejuKtrXOpvkGp9lx3TImhL0KiH-40bAQCBVAz8hGH0zdVg5bOS1kLQLHt2YMkjeQ96KmKxzF9kuDlTVYygrDezUaBHrrNZf3OMkXKtwXwXkN_6dTIoALpchu5EBy2f4HE6JharuA9b-1Ioh-HrVZ3jSKPwlcZ4rHYxHDc_CLJiTt95fNLwtgHo0hQd1nR2wf5muQ-v6zM0F7WYo18UXBmxJeDdX4ooP0PcveeuOOT1FoIWW-Hfj_lUesUb3Alpn2C7d2nuAvwX7LdAL3844Xb9EApk5CPRapcUY_fohS158PVbojE2Qu0uTmkZxP4rrSM4",
+      "tokenType": "bearer",
+      "tokenExpiresAt": "2026-05-28T15:59:59.832973"
+    },
+    "members": [
+      {
+        "id": "current-user-jmcfet@example.com",
+        "name": "jmcfet",
+        "email": "jmcfet@example.com",
+        "phoneNumber": ""
+      },
+      {
+        "id": "marier@boreal.org",
+        "name": "Marie Reed",
+        "email": "marier@boreal.org",
+        "phoneNumber": ""
+      }
+    ],
+    "playType": "singles",
+    "recurrenceId": null
+  }
+]
